@@ -1,0 +1,9 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+*.bak
+*.swp
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+logs/
+/smarterSafetyWall.txt
